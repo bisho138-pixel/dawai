@@ -2,7 +2,7 @@
 importScripts('https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js');
 importScripts('https://www.gstatic.com/firebasejs/10.14.1/firebase-messaging-compat.js');
 firebase.initializeApp({
-    apiKey: '',
+    apiKey: 'AIzaSyCQETxLz76fKGMWPc8Do_-vJFuRGn4FzNQ',
     authDomain: 'dawai-ec49e.firebaseapp.com',
     projectId: 'dawai-ec49e',
     storageBucket: 'dawai-ec49e.firebasestorage.app',
