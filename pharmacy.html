@@ -54,12 +54,12 @@ footer{max-width:760px;margin:0 auto;padding:0 24px 40px;color:var(--muted);font
 <p>بعد التنزيل افتح الملف واضغط «تثبيت». إذا طلب الهاتف إذناً لتثبيت التطبيقات من هذا المصدر، اسمح له مرة واحدة.</p>
 </div>
 <div id="ios" class="note" hidden>
-<p><strong>نسخة الآيفون قريباً.</strong> نعمل على إطلاقها على App Store. حالياً التطبيق متاح لأجهزة أندرويد.</p>
+<p><strong>نسخة الآيفون لا تزال قيد الإنشاء.</strong> التطبيق متاح حالياً لأجهزة أندرويد فقط، وسنعلن عن نسخة الآيفون حين تجهز.</p>
 </div>
 <div id="other">
 <ul>
 <li><strong>أندرويد:</strong> <a href="https://github.com/bisho138-pixel/dawai/releases/latest/download/dawai-pharmacy.apk">نزّل التطبيق</a>، أو امسح الرمز بكاميرا الهاتف.</li>
-<li><strong>آيفون:</strong> قريباً على App Store.</li>
+<li><strong>آيفون:</strong> النسخة لا تزال قيد الإنشاء.</li>
 </ul>
 </div>
 </section>
@@ -68,7 +68,7 @@ footer{max-width:760px;margin:0 auto;padding:0 24px 40px;color:var(--muted);font
 <p class="lead">The pharmacy app: patients nearby ask about medicines, and you answer with one tap: in stock or not.</p>
 <ul>
 <li><strong>Android:</strong> <a href="https://github.com/bisho138-pixel/dawai/releases/latest/download/dawai-pharmacy.apk">download the app</a>, then open the file and tap Install. If your phone asks, allow installs from this source once.</li>
-<li><strong>iPhone:</strong> coming soon to the App Store.</li>
+<li><strong>iPhone:</strong> the iPhone version is still being built.</li>
 </ul>
 </section>
 <script>
@@ -76,15 +76,11 @@ footer{max-width:760px;margin:0 auto;padding:0 24px 40px;color:var(--muted);font
   var ua = navigator.userAgent || '';
   var isAndroid = /Android/i.test(ua);
   var isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-  // Set these once the store listings are live; the printed QR code never needs to change.
-  var PLAY_URL = '';
-  var APP_STORE_URL = '';
   if (isAndroid) {
     document.getElementById('android').hidden = false;
     document.getElementById('other').hidden = true;
-    window.location.replace(PLAY_URL || 'https://github.com/bisho138-pixel/dawai/releases/latest/download/dawai-pharmacy.apk');
+    window.location.replace('https://github.com/bisho138-pixel/dawai/releases/latest/download/dawai-pharmacy.apk');
   } else if (isIOS) {
-    if (APP_STORE_URL) { window.location.replace(APP_STORE_URL); return; }
     document.getElementById('ios').hidden = false;
     document.getElementById('other').hidden = true;
   }
