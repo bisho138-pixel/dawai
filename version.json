@@ -1,0 +1,16 @@
+{
+  "patient": {
+    "version": "1.1.0",
+    "build": 58,
+    "ar": "• إشعار فوري عندما تجد صيدلية دواءك\n• إشعار عندما يتوفر دواء طلبت التنبيه عنه\n• التحديثات القادمة تظهر هنا وتُثبَّت بضغطة واحدة",
+    "en": "• Instant notification when a pharmacy has your medicine\n• Notification when a medicine you asked about is back in stock\n• Future updates show up here and install in one tap",
+    "apk": "https://github.com/bisho138-pixel/dawai/releases/latest/download/dawai.apk"
+  },
+  "pharmacy": {
+    "version": "1.1.0",
+    "build": 58,
+    "ar": "• إشعار فوري بكل طلب جديد، حتى والتطبيق مغلق\n• نسخة الكمبيوتر تملأ الشاشة بالكامل\n• التحديثات القادمة تظهر هنا وتُثبَّت بضغطة واحدة",
+    "en": "• Instant notification for every new request, even when the app is closed\n• The computer version now fills the whole screen\n• Future updates show up here and install in one tap",
+    "apk": "https://github.com/bisho138-pixel/dawai/releases/latest/download/dawai-pharmacy.apk"
+  }
+}

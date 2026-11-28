@@ -69,9 +69,18 @@
       // While the window is open, Firebase hands the message to the page: show it ourselves.
       onMessage(messaging, (payload) => {
         const n = payload.notification || {};
-        new Notification(n.title || 'Dawai Pharmacy', { body: n.body || '', icon: 'icons/Icon-192.png', tag: (payload.data || {}).request_id });
+        const shown = new Notification(n.title || 'Dawai Pharmacy', { body: n.body || '', icon: 'icons/Icon-192.png', tag: (payload.data || {}).request_id });
+        shown.onclick = () => window.focus();
       });
       return await getToken(messaging, { vapidKey, serviceWorkerRegistration: await registration });
+    };
+  </script>
+  <script>
+    window.dawaiReload = async () => {
+      try { await Promise.all(['index.html', 'flutter_bootstrap.js', 'main.dart.js', 'manifest.json'].map((f) => fetch(f, { cache: 'reload' }).catch(() => null))); } catch (e) {}
+      try { for (const r of await navigator.serviceWorker.getRegistrations()) { if (!r.scope.includes('/fcm/')) await r.unregister(); } } catch (e) {}
+      try { for (const k of await caches.keys()) await caches.delete(k); } catch (e) {}
+      location.reload();
     };
   </script>
 </head>
