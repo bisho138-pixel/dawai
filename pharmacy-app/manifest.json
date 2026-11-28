@@ -1,7 +1,7 @@
 {
   "name": "Dawai Pharmacy · دوائي للصيدليات",
   "short_name": "Dawai Pharmacy",
-  "description": "Answer nearby patients asking for a medicine, with one tap.",
+  "description": "دوائي للصيدليات: ردّ على أسئلة المرضى القريبين عن الأدوية بضغطة.",
   "start_url": ".",
   "scope": ".",
   "display": "standalone",
