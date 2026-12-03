@@ -7,10 +7,10 @@
     "apk": "https://github.com/bisho138-pixel/dawai/releases/latest/download/dawai.apk"
   },
   "pharmacy": {
-    "version": "1.2.0",
-    "build": 75,
-    "ar": "• دليل استخدام سريع بعد تسجيل الدخول (وموجود دائماً بالإعدادات)\n• الصيدليات الجديدة بتقدر تسجّل نفسها من شاشة الدخول\n• رقم الإصدار ظاهر بأسفل الإعدادات",
-    "en": "• A quick how-to guide after sign-in (always available in Settings)\n• New pharmacies can register themselves from the sign-in screen\n• The version number now shows at the bottom of Settings",
+    "version": "1.3.0",
+    "build": 86,
+    "ar": "• صفحة «الاشتراك» بالإعدادات: التجربة المجانية وتاريخ انتهائها\n• تنبيه بأعلى شاشة الطلبات قبل انتهاء الاشتراك\n• تحسينات عامة",
+    "en": "• New Subscription panel in Settings: your free trial and when it ends\n• A reminder at the top of the requests screen before the subscription ends\n• General improvements",
     "apk": "https://github.com/bisho138-pixel/dawai/releases/latest/download/dawai-pharmacy.apk"
   }
 }
